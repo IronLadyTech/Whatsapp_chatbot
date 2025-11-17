@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs - Iron Lady</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+        
+        body { 
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        .program-card {
+            backdrop-filter: blur(10px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .program-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+        }
+        
+        .btn-cta {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-cta:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-cta:hover:before {
+            left: 100%;
+        }
+        
+        .header-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .feature-item {
+            transition: all 0.3s ease;
+        }
+        
+        .feature-item:hover {
+            transform: translateX(8px);
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header-gradient shadow-2xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <a href="index.html" class="p-2 hover:bg-white/20 rounded-full transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                    </a>
+                    <div>
+                        <h1 class="text-3xl font-bold text-white tracking-tight">Programs</h1>
+                        <p class="text-white/90 text-sm">Choose Your Leadership Path</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-6 py-12 pb-32">
+        
+        <!-- Hero -->
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-bold text-gray-900 mb-4">Transform Your Leadership</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">From foundational skills to executive mastery</p>
+        </div>
+
+        <!-- Programs Grid -->
+        <div class="grid lg:grid-cols-2 gap-8">
+            
+            <!-- Masterclass -->
+            <div class="program-card bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="bg-gradient-to-br from-amber-400 to-orange-500 p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-6xl">🎓</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-3">Leadership Masterclass</h3>
+                </div>
+                
+                <div class="p-8">
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Your gateway to Iron Lady's leadership ecosystem. Learn the 4 foundational principles that successful women leaders use.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">4 Core Leadership Principles</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Join 500+ Women Leaders</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Interactive Q&A Sessions</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Official Certificate</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://workshops.iamironlady.com/masterclass" target="_blank" 
+                       class="btn-cta block w-full bg-gradient-to-r from-amber-500 to-orange-600 text-white text-center py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-2xl">
+                        Join Masterclass →
+                    </a>
+                </div>
+            </div>
+
+            <!-- LEP -->
+            <div class="program-card bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="bg-gradient-to-br from-purple-500 to-pink-600 p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-6xl">💼</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-3">Leadership Essentials</h3>
+                </div>
+                
+                <div class="p-8">
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Master business warfare with shameless pitching, strategic maximization, and unapologetic mindset for breakthrough success.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Shameless Pitching</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Strategic Maximization</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Unapologetic Mindset</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">1-Year Community Access</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://iamironlady.com/individualPrograms/Leadership_Essentials_Program" target="_blank" 
+                       class="btn-cta block w-full bg-gradient-to-r from-purple-500 to-pink-600 text-white text-center py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-2xl">
+                        Enroll in LEP →
+                    </a>
+                </div>
+            </div>
+
+            <!-- 100BM -->
+            <div class="program-card bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="bg-gradient-to-br from-blue-500 to-cyan-500 p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-6xl">🎯</span>
+                        <span class="bg-white/30 backdrop-blur-sm px-4 py-1 rounded-full text-white text-xs font-bold">ADVANCED</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-3">100 Board Members</h3>
+                </div>
+                
+                <div class="p-8">
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Fast-track 6-8 years into 1-2 years. Develop breakthrough capabilities for board-level roles and C-suite positions.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Breakthrough Capability Development</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Strategic Board-Level Thinking</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Executive Presence Mastery</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Championship Mindset</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://iamironlady.com/individualPrograms/100_Board_Members_Program" target="_blank" 
+                       class="btn-cta block w-full bg-gradient-to-r from-blue-500 to-cyan-600 text-white text-center py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-2xl">
+                        Enroll in 100BM →
+                    </a>
+                </div>
+            </div>
+
+            <!-- MBW -->
+            <div class="program-card bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="bg-gradient-to-br from-red-500 to-pink-600 p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-6xl">⚔️</span>
+                        <span class="bg-white/30 backdrop-blur-sm px-4 py-1 rounded-full text-white text-xs font-bold">MASTERY</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-3">Business Warfare</h3>
+                </div>
+                
+                <div class="p-8">
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Win through ancient Bing-Fa tactics. Become #1 in your domain through strategic dominance and winning obsession.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Ancient Bing-Fa War Tactics</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Market Dominance Strategies</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Winning Obsession Cultivation</span>
+                        </li>
+                        <li class="feature-item flex items-start gap-3">
+                            <span class="text-green-500 text-xl">✓</span>
+                            <span class="text-gray-700">Competitive Advantage Creation</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://iamironlady.com/individualPrograms/Master_of_Business_Warfare" target="_blank" 
+                       class="btn-cta block w-full bg-gradient-to-r from-red-500 to-pink-600 text-white text-center py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-2xl">
+                        Enroll in MBW →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Need Help Section -->
+        <div class="mt-16 bg-gradient-to-r from-purple-600 to-pink-600 rounded-3xl p-12 text-center shadow-2xl">
+            <h3 class="text-4xl font-bold text-white mb-4">Need Help Choosing?</h3>
+            <p class="text-xl text-white/90 mb-8">Our counsellors will guide you to the perfect program</p>
+            <a href="https://wa.me/919876543210?text=I need help choosing a program" target="_blank" 
+               class="inline-block bg-white text-purple-600 px-10 py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+                💬 Chat with Counsellor
+            </a>
+        </div>
+    </main>
+
+    <!-- Floating Doubts Button -->
+    <div class="fixed bottom-28 right-6 z-50">
+        <a href="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform" target="_blank" 
+           class="flex items-center gap-3 bg-gradient-to-r from-green-500 to-emerald-600 text-white px-6 py-4 rounded-full shadow-2xl hover:shadow-3xl transition-all hover:scale-110 font-bold">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            Have Doubts?
+        </a>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-t border-gray-200 shadow-2xl z-40">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex gap-4">
+                <a href="index.html" class="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 text-white text-center py-3 rounded-xl font-bold hover:shadow-xl transition-all hover:scale-105">
+                    🏠 Home
+                </a>
+                <a href="https://wa.me/6375834047" target="_blank" class="flex-1 bg-green-500 text-white text-center py-3 rounded-xl font-bold hover:shadow-xl transition-all hover:scale-105">
+                    💬 WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
